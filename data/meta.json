@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T12:37:18.194Z",
+  "generatedAt": "2026-12-07T12:21:24.095Z",
   "counts": {
     "ukAirports": 166,
     "vrps": 404,
     "ukAirfields": 447,
     "usAirports": 1765,
-    "usAirfields": 22549,
+    "usAirfields": 22557,
     "ukAerodromes": 302,
-    "usAerodromes": 12844,
+    "usAerodromes": 12855,
     "ukFixes": 1180
   },
   "sources": {
